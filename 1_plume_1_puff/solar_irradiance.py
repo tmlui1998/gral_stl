@@ -1,10 +1,8 @@
-"""Estimate clear-sky global horizontal irradiance with the Haurwitz model."""
-
 from datetime import datetime, timezone
 import math
 
-
 def estimate_ghi(latitude, longitude, time):
+    """Estimate clear-sky global horizontal irradiance in W/m² with the Haurwitz model."""
     if time.tzinfo is None:
         raise ValueError("when must include a timezone")
     time = time.astimezone(timezone.utc)

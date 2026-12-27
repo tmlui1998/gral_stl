@@ -15,14 +15,15 @@ from solar_irradiance import estimate_ghi
 TIME_TOLERANCE_MINUTES = 360  # allow a model value up to six hours from the requested time
 REQUEST_TIMEOUT_SECONDS = 60
 
-PROJECT = Path(__file__).resolve().parent
-GRAL_GEB = PROJECT / "Computation" / "GRAL.geb"
-PROJECT_CRS = "EPSG:32640"  # GRAL.geb contains coordinates but no CRS identifier
+PROJECT      = Path(__file__).resolve().parent
+GRAL_GEB     = PROJECT / "Computation" / "GRAL.geb"
+PROJECT_CRS  = "EPSG:32640"  # GRAL.geb contains coordinates but no CRS identifier
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
-ARCHIVE_URL = "https://archive-api.open-meteo.com/v1/archive"
+ARCHIVE_URL  = "https://archive-api.open-meteo.com/v1/archive"
 
 
 def download_weather(url, params):
+    """Request and decode one Open-Meteo response."""
     query   = urllib.parse.urlencode(params)
     request = urllib.request.Request(f"{url}?{query}")
 
@@ -35,6 +36,7 @@ def download_weather(url, params):
     return result
 
 def read_domain_center():
+    """Convert the GRAL domain center from EPSG:32640 to latitude/longitude."""
     values = []
     for line in GRAL_GEB.read_text(encoding="utf-8-sig").splitlines():
         value = line.split("!", 1)[0].strip()
@@ -53,6 +55,7 @@ def read_domain_center():
 
 
 def get_hourly_values(url, site_lat, site_lon, target):
+    """Fetch hourly cloud cover and shortwave radiation around the target time."""
     params = {
         "latitude" : site_lat,
         "longitude": site_lon,
@@ -71,11 +74,10 @@ def get_hourly_values(url, site_lat, site_lon, target):
 
 
 def find_weather_value(target, site_lat, site_lon):
+    """Find the closest valid hourly cloud and radiation observation."""
     now = datetime.now(timezone.utc)
     recent_limit = now - timedelta(days=4)
 
-    # Forecast archives cover recent reports and upcoming times. The reanalysis
-    # archive is used for older dates; try the other endpoint if the first fails.
     if target >= recent_limit:
         sources = [(FORECAST_URL, "Open-Meteo forecast")]
         if target <= now:
@@ -138,6 +140,7 @@ def find_weather_value(target, site_lat, site_lon):
     return None, None, None, reason
 
 def neutral_result(reason):
+    """Return the neutral stability fallback when cloud cover is unavailable."""
     print(f"Cloud cover unavailable: {reason}. Using neutral stability class 4.")
     return {"cloud_fraction": None, 
             "ssrd"          : None,
@@ -147,6 +150,7 @@ def neutral_result(reason):
             }
 
 def main(wind_speed, input_time):
+    """Look up weather and calculate stability for a required UTC timestamp."""
     site_lat, site_lon = read_domain_center()
     target             = datetime.fromisoformat(input_time.replace("Z", "+00:00"))
     if target.tzinfo is None:

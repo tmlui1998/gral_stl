@@ -19,6 +19,7 @@ DEFAULT_STABILITY_CLASS = 4
 LOCAL_TIME_ZONE = ZoneInfo("Asia/Dubai")
 
 def load_inputs():
+    """Load and validate the model input JSON."""
     inputs = json.loads(INPUT_FILE.read_text(encoding="utf-8"))
 
     required = (
@@ -102,6 +103,7 @@ def load_inputs():
     return inputs
 
 def get_stability_class(inputs, start_local):
+    """Get the site's stability class, falling back to neutral class 4."""
     start_utc = start_local.astimezone(timezone.utc)
     try:
         result = find_nearest_weather(
@@ -117,6 +119,7 @@ def get_stability_class(inputs, start_local):
         return DEFAULT_STABILITY_CLASS
 
 def make_records(inputs):
+    """Build matching meteorology and emissions time-series rows."""
     start = datetime(
         int(inputs["year"]),
         int(inputs["month"]),
@@ -134,6 +137,10 @@ def make_records(inputs):
     pg_rows = []
     emission_rows = []
     groups = inputs["source_groups"]
+    emission_events = [
+        {int(value) for value in source["emissions_at_time_s"]}
+        for source in inputs["emission_sources"]
+    ]
 
     for step in range(count):
         offset = step * interval
@@ -148,10 +155,7 @@ def make_records(inputs):
             f"{float(inputs['wind_speed_m_s']):.1f},{stability},1"
         )
 
-        factors = []
-        for source in inputs["emission_sources"]:
-            active = offset in {int(value) for value in source["emissions_at_time_s"]}
-            factors.append("1" if active else "0")
+        factors = ["1" if offset in events else "0" for events in emission_events]
         emission_rows.append(
             f"{moment:%d.%m}\t{moment:%H:%M:%S}\t" + "\t".join(factors)
         )
@@ -159,6 +163,7 @@ def make_records(inputs):
     return start, stability, met_rows, pg_rows, groups, emission_rows
 
 def make_point_rows(inputs):
+    """Format the source and deposition settings for point.dat."""
     deposition = inputs["particle_deposition"]
     rows = [
         "Generated: V2019",
@@ -180,14 +185,18 @@ def make_point_rows(inputs):
     return rows
 
 def write_source_groups(groups):
+    """Write the source-group list into GRAL.geb."""
     lines = GRAL_GEB.read_text(encoding="utf-8-sig").splitlines()
     if len(lines) < 7 or "!" not in lines[6]:
         raise ValueError(f"Unexpected source-group line in {GRAL_GEB}")
     comment = lines[6].split("!", 1)[1].strip()
-    lines[6] = f"{','.join(map(str, groups))},               !{comment}"
-    GRAL_GEB.write_text("\n".join(lines) + "\n", encoding="ascii")
+    updated = f"{','.join(map(str, groups))},               !{comment}"
+    if lines[6] != updated:
+        lines[6] = updated
+        GRAL_GEB.write_text("\n".join(lines) + "\n", encoding="ascii")
 
 def write_source_emission_files(source_count):
+    """Create one daily emissions file per source and remove extras."""
     rows = "\n".join(f"{hour},1,1" for hour in range(24)) + "\n"
     expected_names = set()
 
@@ -201,6 +210,7 @@ def write_source_emission_files(source_count):
             path.unlink()
 
 def main():
+    """Generate the GRAL meteorology and emission input files."""
     inputs = load_inputs()
     start, stability, met_rows, pg_rows, groups, emission_rows = make_records(inputs)
     point_rows = make_point_rows(inputs)

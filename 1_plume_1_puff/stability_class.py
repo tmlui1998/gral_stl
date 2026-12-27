@@ -1,7 +1,5 @@
-"""Scalar stability-class calculation adapted from Version_3/physics.py."""
-
-
 def calculate_stability_class(wind_speed, cloud_fraction, ssrd):
+    """Return the Pasquill stability class from wind, cloud, and radiation."""
     wind      = max(0.0, float(wind_speed))
     cloud     = min(1.0, max(0.0, float(cloud_fraction)))
     radiation = max(0.0, float(ssrd))
