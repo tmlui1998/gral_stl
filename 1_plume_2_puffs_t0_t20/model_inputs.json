@@ -1,0 +1,36 @@
+{
+  "wind_speed_m_s": 5.0,
+  "wind_direction_deg": 90.0,
+  "day": 12,
+  "month": 6,
+  "year": 2025,
+  "hour": 14,
+  "minute": 25,
+  "second": 0,
+  "interval_s": 10,
+  "duration_s": 120,
+  "number_of_emission_sources": 1,
+  "particle_deposition": {
+    "f2_5_percent": 36,
+    "f10_percent": 100,
+    "diameter_pm30_um": 30,
+    "density_kg_m3": 2600,
+    "vdep2_5_m_s": 0.001,
+    "vdep10_m_s": 0.01,
+    "vdep_max_m_s": 0.05,
+    "mode": 2
+  },
+  "emission_sources": [
+    {
+      "source_group": 1,
+      "x_m": 243212.8,
+      "y_m": 2692566.7,
+      "z_m": 2.0,
+      "emission_rate_kg_h": 0.72,
+      "exit_velocity_m_s": 2.0,
+      "diameter_m": 0.2,
+      "temperature_k": 298.15,
+      "emissions_at_time_s": [0, 20]
+    }
+  ]
+}
