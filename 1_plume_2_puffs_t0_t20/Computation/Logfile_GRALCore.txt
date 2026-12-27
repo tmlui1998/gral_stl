@@ -1,0 +1,320 @@
+--------------------------------------------------------------------------------
++  > >         G R A L VERSION: 24.11            < <   +
+Computation started at: 12/25/2026 11:06:49 AM
+Computation folder:     C:\Users\luima\Desktop\GRAL\Different Emissions\1_plume_2_puffs_t0_t20\Computation
+Application hash code:  5f48eeb5942a12b61f6bb9e22d42ec680e10a435
+Source group count: 1
+Total number of blocked cells in 2D: 13997
+ 
+Reading emissions_timeseries.txt successful - mean factors for each source group: 
+  Source group: 1 Mean emission factor: 25.5
+ 
+Total number of point sources: 1
+Total emission [kg/h]: 0.720
+  SG 1[kg/h]: 0.720
+Using a total of 5005 particles (1001 part./s) within the model domain
+
+Transient GRAL mode. Number of weather situations: 12
+Reduce Memory Usage (Staggered Prognostic Grid): 138480 x 162 Cells: 363.4 MByte
+
+Particles per second per weather situation: 1001
+Dispersion time [s]: 5
+Sum of all particles: 5005
+
+GRAL domain area
+  West  (abs): 240966 (rel): 0
+  East  (abs): 245466 (rel): 4500
+  North (abs): 2695167 (rel): 4248
+  South (abs): 2690919 (rel): 0
+  Latitude [°]: 25
+
+  Concentration grid cell nr. in x-direction: 500
+  Concentration grid cell nr. in y-direction: 472
+  Concentration grid size in x direction  [m]: 9
+  Concentration grid size in y direction  [m]: 9
+  Concentration grid size in z direction  [m]: 1
+  Total number of horizontal slices for the concentration grid: 9
+    Slice height above ground [m]: 2
+    Slice height above ground [m]: 4
+    Slice height above ground [m]: 6
+    Slice height above ground [m]: 8
+    Slice height above ground [m]: 10
+    Slice height above ground [m]: 12
+    Slice height above ground [m]: 14
+    Slice height above ground [m]: 16
+    Slice height above ground [m]: 18
+  Top height of the GRAL domain (abs) [m]: 800
+
+  Flow field grid cell nr. in x-direction: 500
+  Flow field grid cell nr. in y-direction: 472
+  Flow field grid size in x direction  [m]: 9
+  Flow field grid size in y direction  [m]: 9
+  Flow field grid cell nr. in z-direction: 54
+  Flow field grid height of first layer [m]: 2
+  Flow field vertical stretching factor : 1.01
+  Flow field grid maximum elevation (abs) [m]: 142
+  Flow field roughness of building walls : 0.001
+
+
+  Transient concentration grid cell nr. in x-direction: 500
+  Transient concentration grid cell nr. in y-direction: 472
+  Transient concentration grid cell nr. in z-direction: 82
+  Transient concentration threshold [µg/m³]: 1E-45
+
+Flat terrain 
+Roughness length [m]: 0.001
+Prognostic approach for buildings
+Number of receptor points: 0
+Writing compressed result files *.grz
+Computing pollutant PM10 with deposition
+Starting computation with weather situation: 1
+
+--------------------------------------------------------------------------------
++  > >         G R A L VERSION: 24.11            < <   +
+Computation started at: 12/25/2026 11:10:02 AM
+Computation folder:     C:\Users\luima\Desktop\GRAL\Different Emissions\1_plume_2_puffs_t0_t20\Computation
+Application hash code:  5f48eeb5942a12b61f6bb9e22d42ec680e10a435
+Source group count: 1
+Total number of blocked cells in 2D: 13997
+ 
+Reading emissions_timeseries.txt successful - mean factors for each source group: 
+  Source group: 1 Mean emission factor: 25.5
+ 
+Total number of point sources: 1
+Total emission [kg/h]: 0.720
+  SG 1[kg/h]: 0.720
+Using a total of 5005 particles (1001 part./s) within the model domain
+
+Transient GRAL mode. Number of weather situations: 12
+Reduce Memory Usage (Staggered Prognostic Grid): 138480 x 162 Cells: 363.4 MByte
+
+Particles per second per weather situation: 1001
+Dispersion time [s]: 5
+Sum of all particles: 5005
+
+GRAL domain area
+  West  (abs): 240966 (rel): 0
+  East  (abs): 245466 (rel): 4500
+  North (abs): 2695167 (rel): 4248
+  South (abs): 2690919 (rel): 0
+  Latitude [°]: 25
+
+  Concentration grid cell nr. in x-direction: 500
+  Concentration grid cell nr. in y-direction: 472
+  Concentration grid size in x direction  [m]: 9
+  Concentration grid size in y direction  [m]: 9
+  Concentration grid size in z direction  [m]: 1
+  Total number of horizontal slices for the concentration grid: 9
+    Slice height above ground [m]: 2
+    Slice height above ground [m]: 4
+    Slice height above ground [m]: 6
+    Slice height above ground [m]: 8
+    Slice height above ground [m]: 10
+    Slice height above ground [m]: 12
+    Slice height above ground [m]: 14
+    Slice height above ground [m]: 16
+    Slice height above ground [m]: 18
+  Top height of the GRAL domain (abs) [m]: 800
+
+  Flow field grid cell nr. in x-direction: 500
+  Flow field grid cell nr. in y-direction: 472
+  Flow field grid size in x direction  [m]: 9
+  Flow field grid size in y direction  [m]: 9
+  Flow field grid cell nr. in z-direction: 54
+  Flow field grid height of first layer [m]: 2
+  Flow field vertical stretching factor : 1.01
+  Flow field grid maximum elevation (abs) [m]: 142
+  Flow field roughness of building walls : 0.001
+
+
+  Transient concentration grid cell nr. in x-direction: 500
+  Transient concentration grid cell nr. in y-direction: 472
+  Transient concentration grid cell nr. in z-direction: 82
+  Transient concentration threshold [µg/m³]: 1E-45
+
+Flat terrain 
+Roughness length [m]: 0.001
+Prognostic approach for buildings
+Number of receptor points: 0
+Writing compressed result files *.grz
+Computing pollutant PM10 with deposition
+Starting computation with weather situation: 1
+
+
+Summarized emission rates per source group in kg
+SG:   1  	
+3.06e-001	
+GRAL simulations finished at: 12/25/2026 11:26:26 AM
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
++  > >         G R A L VERSION: 24.11            < <   +
+Computation started at: 12/25/2026 2:47:33 PM
+Computation folder:     C:\Users\luima\Desktop\GRAL\Different Emissions\For github\1_plume_2_puffs_t0_t20\Computation
+Application hash code:  5f48eeb5942a12b61f6bb9e22d42ec680e10a435
+Source group count: 1
+Total number of blocked cells in 2D: 13997
+ 
+Reading emissions_timeseries.txt successful - mean factors for each source group: 
+  Source group: 1 Mean emission factor: 25.5
+ 
+Total number of point sources: 1
+Total emission [kg/h]: 0.720
+  SG 1[kg/h]: 0.720
+Using a total of 5005 particles (1001 part./s) within the model domain
+
+Transient GRAL mode. Number of weather situations: 12
+Reduce Memory Usage (Staggered Prognostic Grid): 138480 x 162 Cells: 363.4 MByte
+
+Particles per second per weather situation: 1001
+Dispersion time [s]: 5
+Sum of all particles: 5005
+
+GRAL domain area
+  West  (abs): 240966 (rel): 0
+  East  (abs): 245466 (rel): 4500
+  North (abs): 2695167 (rel): 4248
+  South (abs): 2690919 (rel): 0
+  Latitude [°]: 25
+
+  Concentration grid cell nr. in x-direction: 500
+  Concentration grid cell nr. in y-direction: 472
+  Concentration grid size in x direction  [m]: 9
+  Concentration grid size in y direction  [m]: 9
+  Concentration grid size in z direction  [m]: 1
+  Total number of horizontal slices for the concentration grid: 9
+    Slice height above ground [m]: 2
+    Slice height above ground [m]: 4
+    Slice height above ground [m]: 6
+    Slice height above ground [m]: 8
+    Slice height above ground [m]: 10
+    Slice height above ground [m]: 12
+    Slice height above ground [m]: 14
+    Slice height above ground [m]: 16
+    Slice height above ground [m]: 18
+  Top height of the GRAL domain (abs) [m]: 800
+
+  Flow field grid cell nr. in x-direction: 500
+  Flow field grid cell nr. in y-direction: 472
+  Flow field grid size in x direction  [m]: 9
+  Flow field grid size in y direction  [m]: 9
+  Flow field grid cell nr. in z-direction: 54
+  Flow field grid height of first layer [m]: 2
+  Flow field vertical stretching factor : 1.01
+  Flow field grid maximum elevation (abs) [m]: 142
+  Flow field roughness of building walls : 0.001
+
+
+  Transient concentration grid cell nr. in x-direction: 500
+  Transient concentration grid cell nr. in y-direction: 472
+  Transient concentration grid cell nr. in z-direction: 82
+  Transient concentration threshold [µg/m³]: 1E-45
+
+Flat terrain 
+Roughness length [m]: 0.001
+Prognostic approach for buildings
+Number of receptor points: 0
+Writing compressed result files *.grz
+Computing pollutant PM10 with deposition
+Starting computation with weather situation: 1
+
+
+Summarized emission rates per source group in kg
+SG:   1  	
+3.06e-001	
+GRAL simulations finished at: 12/25/2026 3:04:03 PM
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
++  > >         G R A L VERSION: 24.11            < <   +
+Computation started at: 12/26/2026 11:06:33 PM
+Computation folder:     C:\Users\luima\Desktop\GRAL\Different Emissions\For github\1_plume_2_puffs_t0_t20\Computation
+Application hash code:  5f48eeb5942a12b61f6bb9e22d42ec680e10a435
+Source group count: 1
+Total number of blocked cells in 2D: 13997
+ 
+Reading emissions_timeseries.txt successful - mean factors for each source group: 
+  Source group: 1 Mean emission factor: 25.5
+ 
+Total number of point sources: 1
+Total emission [kg/h]: 0.720
+  SG 1[kg/h]: 0.720
+Using a total of 5005 particles (1001 part./s) within the model domain
+
+Transient GRAL mode. Number of weather situations: 24
+Reduce Memory Usage (Staggered Prognostic Grid): 138480 x 162 Cells: 363.4 MByte
+--------------------------------------------------------------------------------
++  > >         G R A L VERSION: 24.11            < <   +
+Computation started at: 12/26/2026 11:07:18 PM
+Computation folder:     C:\Users\luima\Desktop\GRAL\Different Emissions\For github\1_plume_2_puffs_t0_t20\Computation
+Application hash code:  5f48eeb5942a12b61f6bb9e22d42ec680e10a435
+Source group count: 1
+Total number of blocked cells in 2D: 13997
+ 
+Reading emissions_timeseries.txt successful - mean factors for each source group: 
+  Source group: 1 Mean emission factor: 25.5
+ 
+Total number of point sources: 1
+Total emission [kg/h]: 0.720
+  SG 1[kg/h]: 0.720
+Using a total of 5005 particles (1001 part./s) within the model domain
+
+Transient GRAL mode. Number of weather situations: 24
+Reduce Memory Usage (Staggered Prognostic Grid): 138480 x 162 Cells: 363.4 MByte
+
+Particles per second per weather situation: 1001
+Dispersion time [s]: 5
+Sum of all particles: 5005
+
+GRAL domain area
+  West  (abs): 240966 (rel): 0
+  East  (abs): 245466 (rel): 4500
+  North (abs): 2695167 (rel): 4248
+  South (abs): 2690919 (rel): 0
+  Latitude [°]: 25
+
+  Concentration grid cell nr. in x-direction: 500
+  Concentration grid cell nr. in y-direction: 472
+  Concentration grid size in x direction  [m]: 9
+  Concentration grid size in y direction  [m]: 9
+  Concentration grid size in z direction  [m]: 1
+  Total number of horizontal slices for the concentration grid: 9
+    Slice height above ground [m]: 2
+    Slice height above ground [m]: 4
+    Slice height above ground [m]: 6
+    Slice height above ground [m]: 8
+    Slice height above ground [m]: 10
+    Slice height above ground [m]: 12
+    Slice height above ground [m]: 14
+    Slice height above ground [m]: 16
+    Slice height above ground [m]: 18
+  Top height of the GRAL domain (abs) [m]: 800
+
+  Flow field grid cell nr. in x-direction: 500
+  Flow field grid cell nr. in y-direction: 472
+  Flow field grid size in x direction  [m]: 9
+  Flow field grid size in y direction  [m]: 9
+  Flow field grid cell nr. in z-direction: 54
+  Flow field grid height of first layer [m]: 2
+  Flow field vertical stretching factor : 1.01
+  Flow field grid maximum elevation (abs) [m]: 142
+  Flow field roughness of building walls : 0.001
+
+
+  Transient concentration grid cell nr. in x-direction: 500
+  Transient concentration grid cell nr. in y-direction: 472
+  Transient concentration grid cell nr. in z-direction: 82
+  Transient concentration threshold [µg/m³]: 1E-45
+
+Flat terrain 
+Roughness length [m]: 0.001
+Prognostic approach for buildings
+Number of receptor points: 0
+Writing compressed result files *.grz
+Computing pollutant PM10 with deposition
+Starting computation with weather situation: 1
+
+
+Summarized emission rates per source group in kg
+SG:   1  	
+6.12e-001	
+GRAL simulations finished at: 12/26/2026 11:39:47 PM
+--------------------------------------------------------------------------------
