@@ -1,0 +1,11 @@
+9                !cell-size for cartesian wind field in GRAL in x-direction
+9                !cell-size for cartesian wind field in GRAL in y-direction
+2,1.01           !cell-size for cartesian wind field in GRAL in z-direction, streching factor for increasing cells heights with height
+500               !number of cells for counting grid in GRAL in x-direction
+472               !number of cells for counting grid in GRAL in y-direction
+9                !Number of horizontal slices
+1,2,               !Source groups to be computed seperated by a comma
+240966           !West border of GRAL model domain [m]
+245466           !East border of GRAL model domain [m]
+2690919          !South border of GRAL model domain [m]
+2695167          !North border of GRAL model domain [m]

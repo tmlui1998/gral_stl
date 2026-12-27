@@ -1,0 +1,4 @@
+Generated: V2019
+x,y,z,PM10[kg/h],--,--,--,exit vel.[m/s],diameter[m],Temp.[K],Source group,deposition parameters F2.5,F10,DiaMax,Density,VDep2.5,VDep10,VDepMax,Dep_Conc
+243212.8,2692566.7,1,0.72,0,0,0,1,0.2,298.15,1,36,100,30,2600,0.001,0.01,0.05,2
+242053.3,2692466.6,1,0.72,0,0,0,1,0.5,298.15,2,36,100,30,2600,0.001,0.01,0.05,2
