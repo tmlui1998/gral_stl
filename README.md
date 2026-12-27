@@ -2,7 +2,7 @@
 
 This folder contains four GRAL project copies for comparing short point-source releases:
 
-| Project folder | Sources | Release schedule |
+| Project folder | Sources | Release |
 | --- | ---: | --- |
 | `1_plume_1_puff` | 1 | One release event |
 | `1_plume_2_puffs_t0_t20` | 1 | Two release events, at t=0 s and t=20 s |
@@ -288,10 +288,14 @@ From the scenario folder you want to run:
    python make_gral_plume_video.py
    ```
 ## Result
+One source, one emission event:
 ![description](1_plume_1_puff/Computation/gral_plume_with_buildings.gif)
 
+One source, multiple emission events:
 ![description](1_plume_2_puffs_t0_t20/Computation/gral_plume_with_buildings.gif)
 
+Two sources, one emission event each:
 ![description](2_plumes_1_puff_each/Computation/gral_plume_with_buildings.gif)
 
+Two sources, multiple emission events each:
 ![description](2_plumes_2_puffs_each_t0_t20/Computation/gral_plume_with_buildings.gif)
