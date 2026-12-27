@@ -1,0 +1,164 @@
+ 
+------------------------------------------------------------------------------------------------------------------------
+ 
+GRAL computation started at 12/13/2026 9:06:13 PM
+C:\Users\luima\Desktop\GRAL\gral-system-v2411\GRAL V2411\GRAL.exe  	  // GRAL Version
+ 
+Meteorology=====================================================================
+C:\Users\luima\Desktop\GRAL\Weather\output\monthly_5year\01_January.met  	  // Windfield file
+        36  	  // Sectors
+        10  	  // Sector size [deg]
+      10.0  	  // Anemometer height above ground level [m]
+         5  	  // Number of wind speed classes
+Wind speed classes
+    0 m/s  -   0.50m/s
+ 0.50 m/s  -   1.00m/s
+ 1.00 m/s  -   2.00m/s
+ 2.00 m/s  -   3.00m/s
+ 
+General=================================
+      3600  	  // Dispersion time
+      1001  	  // Number of particles per second
+         1  	  // Start with dispersion situation
+     0.001	  // Surface roughness
+ 
+Concentration grids=====================
+         1  	  // Vertical thickness of concentration layers
+        10  	  // Horizontal grid resolution
+         9  	  // Number of horizontal slices
+         2	  // Slice height above ground
+         4	  // Slice height above ground
+         6	  // Slice height above ground
+         8	  // Slice height above ground
+        10	  // Slice height above ground
+        12	  // Slice height above ground
+        14	  // Slice height above ground
+        16	  // Slice height above ground
+        18	  // Slice height above ground
+ 
+GRAL Domain=============================
+       388  	  // Number of cells for counting grid in x-direction
+       367  	  // Number of cells for counting grid in y-direction
+    241090  	  // Western border of GRAL model domain [m]
+    244970  	  // Eastern border of GRAL model domain [m]
+   2690890  	  // Southern border of GRAL model domain [m]
+   2694560  	  // Northern border of GRAL model domain [m]
+ 
+Topography==============================
+Flat terrain
+ 
+Buildings===============================
+    Prognostic	  // Buildings microscale windfield model
+            10  	  // Horizontal Grid resolution
+             2  	  // Vertical thickness of first layer
+          1.01  	  // Vertical stretching factor
+           388  	  // Numbers of flow field cells in x-direction
+           367  	  // Numbers of flow field cells in y-direction
+            40  	  // Numbers of flow field cells in z-direction
+           100  	  // Maximum iterations
+           500  	  // Minimum iterations
+          0.01  	  // Roughness of building walls
+ 
+Write compressed GRAL result files
+ 
+Receptor points=========================
+ 
+GRAL Sources============================
+Point sources===========================
+         1	   Point sources
+x	y	z	PM10[kg/h]	--	--	--	exit vel.[m/s]	diameter[m]	Temp.[K]	Source group	deposition parameters F2.5	 F10	DiaMax	Density	VDep2.5	VDep10	VDepMax	Dep_Conc
+241602.7	2691491.8	10	0.72	0	0	0	2	0.2	293.15	1	0	0	3500	0	0	0	0	0
+Area sources============================
+         0	   Area sources
+C:\Users\luima\Desktop\GRAL\Testing\Emissions\Asources.txt
+Line sources============================
+         0	  Line sources
+C:\Users\luima\Desktop\GRAL\Testing\Emissions\Lsources.txt
+ 
+------------------------------------------------------------------------------------------------------------------------
+ 
+GRAL computation started at 12/13/2026 9:06:18 PM
+C:\Users\luima\Desktop\GRAL\gral-system-v2411\GRAL V2411\GRAL.exe  	  // GRAL Version
+ 
+Meteorology=====================================================================
+C:\Users\luima\Desktop\GRAL\Weather\output\monthly_5year\01_January.met  	  // Windfield file
+        36  	  // Sectors
+        10  	  // Sector size [deg]
+      10.0  	  // Anemometer height above ground level [m]
+         5  	  // Number of wind speed classes
+Wind speed classes
+    0 m/s  -   0.50m/s
+ 0.50 m/s  -   1.00m/s
+ 1.00 m/s  -   2.00m/s
+ 2.00 m/s  -   3.00m/s
+ 
+General=================================
+      3600  	  // Dispersion time
+      1001  	  // Number of particles per second
+         1  	  // Start with dispersion situation
+     0.001	  // Surface roughness
+ 
+Concentration grids=====================
+         1  	  // Vertical thickness of concentration layers
+        10  	  // Horizontal grid resolution
+         9  	  // Number of horizontal slices
+         2	  // Slice height above ground
+         4	  // Slice height above ground
+         6	  // Slice height above ground
+         8	  // Slice height above ground
+        10	  // Slice height above ground
+        12	  // Slice height above ground
+        14	  // Slice height above ground
+        16	  // Slice height above ground
+        18	  // Slice height above ground
+ 
+GRAL Domain=============================
+       388  	  // Number of cells for counting grid in x-direction
+       367  	  // Number of cells for counting grid in y-direction
+    241090  	  // Western border of GRAL model domain [m]
+    244970  	  // Eastern border of GRAL model domain [m]
+   2690890  	  // Southern border of GRAL model domain [m]
+   2694560  	  // Northern border of GRAL model domain [m]
+ 
+Topography==============================
+Flat terrain
+ 
+Buildings===============================
+    Prognostic	  // Buildings microscale windfield model
+            10  	  // Horizontal Grid resolution
+             2  	  // Vertical thickness of first layer
+          1.01  	  // Vertical stretching factor
+           388  	  // Numbers of flow field cells in x-direction
+           367  	  // Numbers of flow field cells in y-direction
+            40  	  // Numbers of flow field cells in z-direction
+           100  	  // Maximum iterations
+           500  	  // Minimum iterations
+          0.01  	  // Roughness of building walls
+ 
+Write compressed GRAL result files
+ 
+Receptor points=========================
+ 
+GRAL Sources============================
+Point sources===========================
+         1	   Point sources
+x	y	z	PM10[kg/h]	--	--	--	exit vel.[m/s]	diameter[m]	Temp.[K]	Source group	deposition parameters F2.5	 F10	DiaMax	Density	VDep2.5	VDep10	VDepMax	Dep_Conc
+241602.7	2691491.8	10	0.72	0	0	0	2	0.2	293.15	1	0	0	3500	0	0	0	0	0
+Area sources============================
+         0	   Area sources
+C:\Users\luima\Desktop\GRAL\Testing\Emissions\Asources.txt
+Line sources============================
+         0	  Line sources
+C:\Users\luima\Desktop\GRAL\Testing\Emissions\Lsources.txt
+ 
+------------------------------------------------------------------------------------------------------------------------
+ 
+GRAL breaked at 12/13/2026 9:06:25 PM
+ 
+         1	 Number of weather situations
+ 
+------------------------------------------------------------------------------------------------------------------------
+ 
+GRAL breaked at 12/13/2026 9:07:21 PM
+ 
+         1	 Number of weather situations
